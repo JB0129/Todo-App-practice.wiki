@@ -1,11 +1,12 @@
 # :fire: 오펜하이머
+- [프로젝트 소개](https://github.com/JB0129/Todo-App-practice/wiki)
 
 ## :pushpin: Rules
-- [팀 규칙]()
-- [깃 브랜치 컨벤션]()
+- [팀 규칙](https://github.com/JB0129/Todo-App-practice/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [깃 브랜치 컨벤션](https://github.com/JB0129/Todo-App-practice/wiki/Git-Convention)
 - [커밋 메시지 컨벤션](https://github.com/JB0129/Todo-App-practice/wiki/Commit-Convention)
-- [[FE] 코딩 컨벤션]()
-- [[BE] 코딩 컨벤션]()
+- [[FE] 코딩 컨벤션](https://github.com/JB0129/Todo-App-practice/wiki/%5BFE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [[BE] 코딩 컨벤션](https://github.com/JB0129/Todo-App-practice/wiki/%5BBE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## :memo: Project Specification
 - [팀 노션 페이지](https://www.notion.so/dc04dbdde5fa492892c47da526f57051?v=30b58e77e8b945f3a65ef078bbdcbda2)
