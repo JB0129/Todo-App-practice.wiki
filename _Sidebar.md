@@ -7,11 +7,11 @@
 - [BE] 코딩 컨벤션
 
 ## Project Specification
-- 팀 노션 페이지
-- 사용자 요구사항 정의서
-- 화면 정의서
-- ERD
-- API 명세서
-- AWS CloudWatch 대시보드
-- Figma
-- 배포 주소
+- * [팀 노션 페이지] ()
+- * [Figma] ()
+- * [사용자 요구사항 정의서] ()
+- * [화면 정의서] ()
+- * [ERD] ()
+- * [API 명세서 (RestDocs)] ()
+- * [AWS CloudWatch 대시보드] ()
+- * [배포 주소] ()
