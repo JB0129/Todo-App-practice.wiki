@@ -2,8 +2,8 @@
 
 ## :pushpin: Rules
 - [팀 규칙]()
-- [깃 컨벤션]()
-- [커밋 컨벤션]()
+- [깃 브랜치 컨벤션]()
+- [커밋 메시지 컨벤션](https://github.com/JB0129/Todo-App-practice/wiki/Commit-Convention)
 - [[FE] 코딩 컨벤션]()
 - [[BE] 코딩 컨벤션]()
 
