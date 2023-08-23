@@ -12,5 +12,6 @@
 - 화면 정의서
 - ERD
 - API 명세서
+- AWS CloudWatch 대시보드
 - Figma
 - 배포 주소
