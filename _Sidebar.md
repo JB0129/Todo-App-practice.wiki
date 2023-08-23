@@ -1,4 +1,4 @@
-# :fire:오펜하이머
+# :fire: 오펜하이머
 
 ## :pushpin:Rules
 * [팀 규칙]()
