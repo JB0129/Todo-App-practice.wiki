@@ -2,20 +2,25 @@
 
 ## 1. 함수 작성
 - 이벤트 함수 앞에는 handle을 붙입니다.
-- 함수는 가장 작은 단위로, 재사용이 가능하며, 독립적으로 작성합니다.
 - 함수 이름은 함수의 기능을 나타내야합니다.
+- 함수는 가장 작은 단위로, 재사용이 가능하며, 독립적으로 작성합니다.
+```
+const handleLogin = () => {
+  return setLogin(true);
+}
+```
 
 <br>
 
 ## 2. 변수 작성
 - 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
 
-| 종류 | 케이스 |
-|:---:|:---:|
-| 컴포넌트 / 파일 | `파스칼 케이스(PascalCase)` |
-| interface / type 별칭 / styled component | `파스칼 케이스(PascalCase)` |
-| 함수명, 변수명 및 그 외 | `카멜 케이스(camelCase)` |
-| 환경 변수명 (.env) | `스네이크 케이스(SNAKE_CASE)` |
+| 종류 | 케이스 | 예시 |
+|:---:|:---:|:---:|
+| 컴포넌트 / 파일 | `파스칼 케이스` | PascalCase |
+| interface / type 별칭 / styled component | `파스칼 케이스` | PascalCase |
+| 함수명, 변수명 및 그 외 | `카멜 케이스` | camelCase |
+| 환경 변수명 (.env) | `스네이크 케이스` | SNAKE_CASE |
 
 <br>
 
@@ -23,6 +28,9 @@
 - 주석으로 변수를 설명합니다.
 - 타인이 알아볼 수 있도록 코드를 정리합니다. (항상 가독성을 생각합니다.)
 - 직관적으로 이해하기 어려운 코드라고 판단되면 주석을 작성합니다.
+```
+const memberData = useSelector(state => state.member.memberInfo)
+```
 
 <br>
 
