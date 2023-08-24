@@ -11,7 +11,7 @@
 ## :memo: Project Specification
 - [팀 노션 페이지](https://www.notion.so/dc04dbdde5fa492892c47da526f57051?v=30b58e77e8b945f3a65ef078bbdcbda2)
 - [Figma]()
-- [사용자 요구사항 정의서]()
+- [사용자 요구사항 정의서](https://onedrive.live.com/edit.aspx?resid=B042E1F5346FA63A!1475&ithint=file%2cxlsx&authkey=!APrAUXemM3W2SDA)
 - [화면 정의서]()
 - [ERD]()
 - [API 명세서 (RestDocs)]()
