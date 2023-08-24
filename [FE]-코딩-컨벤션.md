@@ -9,9 +9,13 @@
 
 ## 2. 변수 작성
 - 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
-- 환경 변수명 : `스네이크 케이스(SNAKE_CASE)`
-- 컴포넌트, 컴포넌트 파일 이름 : `파스칼 케이스(PascalCase)`
-- CSS 클래스명 및 그 외 : `카멜 케이스(camelCase)`
+
+| 종류 | 케이스 |
+|:---:|:---:|
+| 컴포넌트 / 파일 | `파스칼 케이스(PascalCase)` |
+| interface / type 별칭 / styled component | `파스칼 케이스(PascalCase)` |
+| 함수명, 변수명 및 그 외 | `카멜 케이스(camelCase)` |
+| 환경 변수명 (.env) | `스네이크 케이스(SNAKE_CASE)` |
 
 <br>
 
@@ -24,6 +28,65 @@
 
 ## 4. 컴포넌트 구성
 ```
-컴포넌트 구성
+export default function Main () {
+  return (
+    <div>이러한 형태의 컴포넌트로 작성하기!</div>
+  )
+}
+```
+
+<br>
+
+## 5. import 순서
+- 순서 : **내장** (ex. 'react') => **외부** (ex. 서드파티 노트 모듈) => **내부**
+```
+예시) <br>
+import React, { useState, useEffect, useCallback } from "react";
+import { useSelector, useDispatch } from "react-redux";
+import axios from 'axios';
+
+import Typography from "@material-ui/core/Typography";
+import Grid from "@material-ui/core/Grid";
+import { DatePicker } from "@material-ui/pickers";
+
+import { getServiceURL } from '../../utils/getServiceURL";
+import { sectionTitleEnum } from "../../constants";
+import CustomButton from "../components/CustomButton";
+import Title from "../components/Title";
 ```
 <br>
+
+## 그 외 규칙
+1. children이 불필요할 때 셀프 클로징 태그 사용하기
+```
+// 틀린 예시
+<input></input>
+```
+```
+// 올바른 예시
+<input />
+```
+
+2. div가 불필요할 때는 fragment 사용하기
+```
+// 틀린 예시
+const InfoText = () => {
+  return (
+    <h1>Welcome!</h1>
+    <p>This our new page, we're glad you're are here!</p>
+  )
+}
+```
+```
+// 올바른 예시
+const InfoText = () => {
+  return (
+    <>
+      <h1>Welcome!</h1>
+      <p>This our new page, we're glad you're are here!</p>
+    </>
+  )
+}
+```
+
+3. 
