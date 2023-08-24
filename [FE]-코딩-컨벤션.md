@@ -75,6 +75,8 @@ import Title from "../components/Title";
 <input />
 ```
 
+<br>
+
 **2. div가 불필요할 때는 fragment 사용하기**
 ```
 // 틀린 예시
