@@ -1,5 +1,5 @@
 # :fire: 오펜하이머
-- [프로젝트 소개](https://github.com/JB0129/Todo-App-practice/wiki)
+- [소개](https://github.com/JB0129/Todo-App-practice/wiki)
 
 ## :pushpin: Rules
 - [팀 규칙](https://github.com/JB0129/Todo-App-practice/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
