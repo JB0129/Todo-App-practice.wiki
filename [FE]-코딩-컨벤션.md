@@ -57,7 +57,7 @@ import Title from "../components/Title";
 <br>
 
 ## 그 외 규칙
-1. children이 불필요할 때 셀프 클로징 태그 사용하기
+**1. children이 불필요할 때 셀프 클로징 태그 사용하기**
 ```
 // 틀린 예시
 <input></input>
@@ -67,7 +67,7 @@ import Title from "../components/Title";
 <input />
 ```
 
-2. div가 불필요할 때는 fragment 사용하기
+**2. div가 불필요할 때는 fragment 사용하기**
 ```
 // 틀린 예시
 const InfoText = () => {
@@ -88,5 +88,3 @@ const InfoText = () => {
   )
 }
 ```
-
-3. 
